@@ -26,7 +26,8 @@
 - Figma
 - Canva
 - Adobe Photoshop  
-
+- Capcut
+  
 ---
 
 ## 📚 What I’m Working On
